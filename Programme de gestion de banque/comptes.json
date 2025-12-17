@@ -1,0 +1,17 @@
+{
+    "001": {
+        "mot_de_passe": "3005",
+        "solde_fc": 30.0,
+        "solde_usd": 0
+    },
+    "patrickclaython": {
+        "mot_de_passe": "1234",
+        "solde_fc": 30000.0,
+        "solde_usd": 0
+    },
+    "jamesharden": {
+        "mot_de_passe": "0987",
+        "solde_fc": 0,
+        "solde_usd": 0
+    }
+}
